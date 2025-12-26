@@ -1,0 +1,12 @@
+{
+  "proxy": {
+    "description": "代理地址，用于访问 beeg.com",
+    "type": "string",
+    "default": ""
+  },
+  "blur_level": {
+    "description": "视频封面打码程度 (0-100, 0为不打码, 100为完全打码)",
+    "type": "int",
+    "default": 50
+  }
+}
